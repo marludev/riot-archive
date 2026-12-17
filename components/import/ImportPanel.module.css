@@ -1,0 +1,163 @@
+.panel {
+  width: min(100%, 880px);
+  margin: 0 auto;
+  text-align: left;
+  border-radius: 18px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  color: var(--text);
+  overflow: hidden;
+}
+.banner {
+  background:
+    linear-gradient(90deg, #161622 4%, #151622e3 36%, #15142124 85%),
+    url(/Jinx_0.jpg) 42% 13% / cover;
+  padding: 44px clamp(22px, 4vw, 46px);
+}
+.banner h1 {
+  font-size: clamp(27px, 3vw, 39px);
+  letter-spacing: -0.045em;
+  margin: 14px 0 8px;
+  line-height: 1.13;
+}
+.banner p {
+  color: #d2d2de;
+  max-width: 63%;
+  font-size: 14px;
+}
+.body {
+  padding: clamp(16px, 3.5vw, 34px);
+}
+.zone {
+  width: 100%;
+  padding: 36px 14px;
+  min-height: 255px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #111218;
+  border: 1.5px dashed #464955;
+  border-radius: 14px;
+  color: var(--text);
+  text-align: center;
+}
+button.zone:hover,
+.zone[data-dragging='true'] {
+  border-color: var(--red);
+  background: #20171d;
+}
+button.zone > * {
+  pointer-events: none;
+}
+.zone > svg {
+  width: 54px;
+  height: 54px;
+  padding: 13px;
+  border-radius: 15px;
+  background: #ff495d18;
+  color: var(--red);
+  margin-bottom: 6px;
+}
+.zone strong,
+.zone h2 {
+  font-size: 19px;
+  font-weight: 620;
+  letter-spacing: -0.5px;
+}
+.zone > span:not(:global(.primary)),
+.zone p,
+.note p {
+  font-size: 13px;
+  color: var(--muted);
+}
+.zone :global(.primary) {
+  margin-top: 10px;
+  height: 40px;
+  gap: 10px;
+}
+.zone progress {
+  width: min(290px, 95%);
+  accent-color: var(--red);
+}
+.password {
+  background: var(--card);
+  border: 1px solid #464955;
+  border-radius: 8px;
+  width: min(290px, 100%);
+  padding: 11px 14px;
+  margin-top: 6px;
+}
+.folder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin: 23px auto 0;
+  color: #cacbda;
+  font-size: 13px;
+  font-weight: 550;
+}
+.folder:hover {
+  color: white;
+}
+.problem,
+.note {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+.problem {
+  font-size: 13px;
+  margin-top: 22px;
+  background: #ff495d10;
+  padding: 14px;
+  border-radius: 9px;
+  color: #ff9fa9;
+}
+.note {
+  border-top: 1px solid var(--line);
+  padding: 22px clamp(20px, 4vw, 36px);
+  background: #13141a;
+}
+.note svg {
+  color: var(--green);
+  width: 20px;
+  height: 20px;
+}
+.note strong {
+  font-size: 13px;
+  font-weight: 600;
+}
+.note p {
+  margin-top: 4px;
+  line-height: 1.6;
+}
+@media (max-width: 600px) {
+  .banner {
+    padding: 26px 20px;
+    background-position: 62% top;
+  }
+  .banner h1 {
+    max-width: 67%;
+  }
+  .banner p {
+    font-size: 12px;
+    max-width: 80%;
+  }
+  .zone {
+    min-height: 225px;
+    padding: 22px 10px;
+  }
+  .zone strong {
+    font-size: 16px;
+  }
+  .zone > span:not(:global(.primary)),
+  .note p {
+    font-size: 12px;
+  }
+  .folder {
+    margin-top: 17px;
+  }
+}
